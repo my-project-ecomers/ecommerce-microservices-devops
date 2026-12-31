@@ -1,0 +1,7 @@
+---
+- name: Configure E-CommerceStore application server
+  hosts: app_servers
+  become: true
+  roles:
+    - common
+    - docker
